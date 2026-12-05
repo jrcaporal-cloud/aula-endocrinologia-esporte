@@ -1,0 +1,1 @@
+import{r as e,M as a,i as u,k as c}from"./index-BMCh05p9.js";function m(r){const t=e.useRef(0),{isStatic:o}=e.useContext(a);e.useEffect(()=>{if(o)return;const n=({timestamp:i,delta:s})=>{t.current||(t.current=i),r(i-t.current,s)};return u.update(n,!0),()=>c(n)},[r])}export{m as u};

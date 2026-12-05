@@ -1,0 +1,1 @@
+import{j as a}from"./index-BMCh05p9.js";const p={fontFamily:"var(--font-body)"},f=({x:o,y:t,r:$=10,color:s})=>a.jsx("path",{d:`M ${o} ${t-$*2} C ${o+$*.4} ${t-$*1.2} ${o+$} ${t-$*.6} ${o+$} ${t} A ${$} ${$} 0 0 1 ${o-$} ${t} C ${o-$} ${t-$*.6} ${o-$*.4} ${t-$*1.2} ${o} ${t-$*2} Z`,fill:s});export{f as D,p as S};

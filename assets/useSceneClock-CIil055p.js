@@ -1,0 +1,1 @@
+import{b as s,r as m}from"./index-BMCh05p9.js";import{u}from"./use-animation-frame-Df8jztUw.js";function p(a,e,o){const t=s(e?o:0);u((c,n)=>{if(e){t.get()!==o&&t.set(o);return}a||t.set(t.get()+Math.min(n,100)/1e3)});const r=m.useCallback(()=>t.set(e?o:0),[t,e,o]);return{clock:t,restart:r}}export{p as u};

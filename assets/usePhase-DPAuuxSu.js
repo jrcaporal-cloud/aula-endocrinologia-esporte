@@ -1,0 +1,1 @@
+import{r as e}from"./index-BMCh05p9.js";const h=(t,s)=>{const[u,i]=e.useState(0),n=e.useRef(t);return e.useEffect(()=>{n.current=t},[t]),e.useEffect(()=>{if(s)return;let r=0,a=performance.now();const o=c=>{const f=Math.min((c-a)/1e3,.05);a=c,i(m=>(m+f*n.current)%1e3),r=requestAnimationFrame(o)};return r=requestAnimationFrame(o),()=>cancelAnimationFrame(r)},[s]),u};export{h as u};

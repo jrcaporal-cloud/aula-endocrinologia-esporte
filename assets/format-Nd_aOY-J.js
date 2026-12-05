@@ -1,0 +1,1 @@
+const n=(r,e=1)=>{const t=r.toFixed(e);return`${t.startsWith("-")&&Number(t)!==0?"−":""}${t.replace("-","").replace(".",",")}`},s=(r,e=0)=>{const t=Number(r.toFixed(e));return t===0?n(0,e):`${t>0?"+":"−"}${n(Math.abs(t),e)}`},i=(r,e=1)=>`${n(r,e)}%`;export{n as b,i as p,s};

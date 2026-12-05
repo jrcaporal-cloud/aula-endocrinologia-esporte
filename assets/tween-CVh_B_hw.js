@@ -1,0 +1,1 @@
+import{am as u,b8 as m,aj as p}from"./index-BMCh05p9.js";const y=o=>({from:{...o},cur:{...o},step:-1,keys:Object.keys(o)}),b=(o,n,s,a,f)=>{const c=n[s];if(o.step!==s){for(const e of o.keys)o.from[e]=o.cur[e];o.step=s}for(const e of o.keys){const r=c.win?.[e],k=u(r?m(a,r[0],r[1]):m(a,0,Math.max(f,.001)));o.cur[e]=p(o.from[e],c.to[e],k)}return o.cur};export{b as a,y as m};

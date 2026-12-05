@@ -1,0 +1,1 @@
+import{r as s}from"./index-BMCh05p9.js";const h=(e,c,t,o=0)=>{const[l,u]=s.useState({key:t,i:o});return s.useEffect(()=>{if(!c||e.length<2)return;let m,i=o;const n=()=>{m=window.setTimeout(()=>{i=(i+1)%e.length,u({key:t,i}),n()},e[i])};return n(),()=>window.clearTimeout(m)},[c,e,t,o]),c&&l.key===t?l.i:o};export{h as u};
